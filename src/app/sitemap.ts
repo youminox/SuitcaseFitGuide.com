@@ -6,6 +6,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
   const staticPages = [
     "",
+    "/carlos-eden-lingan-borja/",
     "/privacy-policy/",
     "/terms-of-service/",
     "/amazon-affiliate-disclosure/",
@@ -15,7 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${SITE_URL}${path}`,
     lastModified: now,
     changeFrequency: "weekly" as const,
-    priority: path === "" ? 1.0 : 0.4,
+    priority: path === "" ? 1.0 : path === "/carlos-eden-lingan-borja/" ? 0.7 : 0.4,
   }));
 
   const clusterPages = CLUSTERS.map((c) => ({

@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
       <div className="prose prose-slate mt-6 max-w-none text-sm leading-relaxed">
         <p>
           <strong>{SITE_DOMAIN}</strong> is owned and operated by{" "}
-          <strong>CARLOS LINGAN BORJA</strong>, domiciled in Lima, Peru (contact:{" "}
+          <strong>CARLOS EDEN LINGAN BORJA</strong>, domiciled in Lima, Peru (contact:{" "}
           <a href="mailto:info@charlielingan.com">info@charlielingan.com</a>). This Privacy Policy
           explains how we collect, use, and protect information when you visit {SITE_DOMAIN}.
         </p>

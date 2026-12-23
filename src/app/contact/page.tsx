@@ -19,7 +19,7 @@ export default function ContactPage() {
         <h2 className="font-display text-lg font-bold text-[#0f2744]">Direct Contact Details</h2>
         <ul className="mt-3 space-y-2 text-sm text-[#14181f]">
           <li>
-            <strong>Publisher:</strong> CARLOS LINGAN BORJA
+            <strong>Publisher:</strong> CARLOS EDEN LINGAN BORJA
           </li>
           <li>
             <strong>Location:</strong> Lima, Peru

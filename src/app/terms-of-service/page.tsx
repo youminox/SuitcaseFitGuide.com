@@ -15,7 +15,7 @@ export default function TermsOfServicePage() {
       <div className="prose prose-slate mt-6 max-w-none text-sm leading-relaxed">
         <p>
           By accessing <strong>{SITE_DOMAIN}</strong>, operated by{" "}
-          <strong>CARLOS LINGAN BORJA</strong> (Lima, Peru;{" "}
+          <strong>CARLOS EDEN LINGAN BORJA</strong> (Lima, Peru;{" "}
           <a href="mailto:info@charlielingan.com">info@charlielingan.com</a>), you agree to these
           Terms of Service.
         </p>
@@ -29,7 +29,7 @@ export default function TermsOfServicePage() {
         <h2>2. Intellectual Property</h2>
         <p>
           All editorial guides, dimension tables, software tools, and layout elements on{" "}
-          {SITE_DOMAIN} are the property of CARLOS LINGAN BORJA and may not be republished or
+          {SITE_DOMAIN} are the property of CARLOS EDEN LINGAN BORJA and may not be republished or
           scraped for commercial redistribution without written permission.
         </p>
         <h2>3. Limitation of Liability</h2>

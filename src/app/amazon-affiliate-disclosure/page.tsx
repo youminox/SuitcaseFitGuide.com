@@ -16,7 +16,7 @@ export default function AmazonAffiliateDisclosurePage() {
 
       <div className="prose prose-slate mt-6 max-w-none text-sm leading-relaxed">
         <p>
-          <strong>{SITE_DOMAIN}</strong>, operated by <strong>CARLOS LINGAN BORJA</strong> (Lima,
+          <strong>{SITE_DOMAIN}</strong>, operated by <strong>CARLOS EDEN LINGAN BORJA</strong> (Lima,
           Peru; <a href="mailto:info@charlielingan.com">info@charlielingan.com</a>), is a
           participant in the Amazon Services LLC Associates Program and the Amazon EU Associates
           Programme, affiliate advertising programs designed to provide a means for sites to earn

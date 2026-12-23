@@ -76,8 +76,14 @@ export default function Footer() {
 
         <div className="mt-10 border-t border-white/15 pt-6 text-xs text-[#94a3b8] flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN}. Operated by CARLOS LINGAN BORJA (Lima, Peru) ·
-            info@charlielingan.com
+            © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="text-[#e2e8f0] hover:text-white underline underline-offset-2 font-medium"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             As an Amazon Associate, {SITE_DOMAIN} earns from qualifying purchases.

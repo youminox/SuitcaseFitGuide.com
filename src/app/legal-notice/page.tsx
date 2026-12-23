@@ -18,7 +18,7 @@ export default function LegalNoticePage() {
             <strong>Website:</strong> {SITE_DOMAIN} ({SITE_URL})
           </li>
           <li>
-            <strong>Owner &amp; Operator:</strong> CARLOS LINGAN BORJA
+            <strong>Owner &amp; Operator:</strong> CARLOS EDEN LINGAN BORJA
           </li>
           <li>
             <strong>Domicile:</strong> Lima, Peru
